@@ -62,13 +62,11 @@
                 <groupId>org.junit.jupiter</groupId>
                 <artifactId>junit-jupiter</artifactId>
                 <version>${latest.junit.version}</version>
-                <scope>test</scope>
             </dependency>
             <dependency>
                 <groupId>org.assertj</groupId>
                 <artifactId>assertj-core</artifactId>
                 <version>${latest.assertj.version}</version>
-                <scope>test</scope>
             </dependency>
             <dependency>
                 <groupId>net.datafaker</groupId>
