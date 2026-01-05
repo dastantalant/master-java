@@ -21,5 +21,6 @@
         <module>maths</module>
         <module>maths/ed-cooper.shunting-yard</module>
         <module>maths/expr4j.expr4j</module>
+        <module>maths/fasseg.exp4j</module>
     </modules>
 </project>
