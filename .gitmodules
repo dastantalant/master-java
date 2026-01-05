@@ -10,3 +10,15 @@
 [submodule "algorithms/TheAlgorithms-Java"]
 	path = algorithms/TheAlgorithms-Java
 	url = https://github.com/TheAlgorithms/Java.git
+[submodule "projects/maths/ezylang.EvalEx"]
+	path = projects/maths/ezylang.EvalEx
+	url = https://github.com/ezylang/EvalEx
+[submodule "projects/maths/ezylang.EvalEx-big-math"]
+	path = projects/maths/ezylang.EvalEx-big-math
+	url = https://github.com/ezylang/EvalEx-big-math
+[submodule "projects/maths/eobermuhlner.big-math"]
+	path = projects/maths/eobermuhlner.big-math
+	url = https://github.com/eobermuhlner/big-math
+[submodule "projects/maths/mP1.j2cl-big-math"]
+	path = projects/maths/mP1.j2cl-big-math
+	url = https://github.com/mP1/j2cl-big-math
