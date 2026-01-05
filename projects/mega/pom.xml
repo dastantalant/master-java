@@ -12,24 +12,17 @@
     <artifactId>mega</artifactId>
 
     <properties>
-        <maven.compiler.source>${latest.java.version}</maven.compiler.source>
-        <maven.compiler.target>${latest.java.version}</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
         <commons-lang3.version>3.20.0</commons-lang3.version> <!-- Nov 12, 2025 -->
-        <jackson.dataformat.version>3.0.3</jackson.dataformat.version> <!-- Nov 28, 2025 -->
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter</artifactId>
-            <version>${latest.spring-boot.version}</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-restclient</artifactId>
-            <version>${latest.spring-boot.version}</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
@@ -39,12 +32,10 @@
         <dependency>
             <groupId>tools.jackson.dataformat</groupId>
             <artifactId>jackson-dataformat-csv</artifactId>
-            <version>${jackson.dataformat.version}</version>
         </dependency>
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>${latest.lombok.version}</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

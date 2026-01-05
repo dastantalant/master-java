@@ -11,10 +11,4 @@
 
     <artifactId>language-features</artifactId>
 
-    <properties>
-        <maven.compiler.source>${latest.java.version}</maven.compiler.source>
-        <maven.compiler.target>${latest.java.version}</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
-
 </project>

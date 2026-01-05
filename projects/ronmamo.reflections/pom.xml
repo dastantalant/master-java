@@ -12,10 +12,6 @@
     <artifactId>ronmamo.reflections</artifactId>
 
     <properties>
-        <maven.compiler.source>${latest.java.version}</maven.compiler.source>
-        <maven.compiler.target>${latest.java.version}</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
         <javassist.version>3.30.2-GA</javassist.version> <!-- Dec 24, 2023 -->
         <doclint>none</doclint>
     </properties>
@@ -70,6 +66,7 @@
             <optional>true</optional><!-- case: when using jboss-vfs -->
         </dependency>
 
+        <!-- TODO managed version from parent-->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter-engine</artifactId>

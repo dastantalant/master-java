@@ -14,18 +14,12 @@
     <description>A simple tool to rename files</description>
 
     <properties>
-        <maven.compiler.source>25</maven.compiler.source>
-        <maven.compiler.target>25</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
         <pdfbox.version>3.0.5</pdfbox.version> <!-- May 01, 2025 -->
-        <jackson.version>2.19.1</jackson.version><!-- Jun 14, 2025 -->
     </properties>
     <dependencies>
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.38</version><!-- Mar 31, 2025 -->
         </dependency>
         <dependency>
             <groupId>ch.qos.logback</groupId>
@@ -122,12 +116,10 @@
         <dependency>
             <groupId>com.fasterxml.jackson.dataformat</groupId>
             <artifactId>jackson-dataformat-csv</artifactId>
-            <version>${jackson.version}</version>
         </dependency>
         <dependency>
             <groupId>com.fasterxml.jackson.datatype</groupId>
             <artifactId>jackson-datatype-jsr310</artifactId>
-            <version>${jackson.version}</version>
         </dependency>
 
         <dependency>
