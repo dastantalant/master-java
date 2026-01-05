@@ -17,5 +17,6 @@
     <modules>
         <module>jlox</module>
         <module>mega</module>
+        <module>file-renamer</module>
     </modules>
 </project>
