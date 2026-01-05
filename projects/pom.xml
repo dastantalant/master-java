@@ -18,5 +18,7 @@
         <module>jlox</module>
         <module>mega</module>
         <module>file-renamer</module>
+        <module>maths</module>
+        <module>maths/ed-cooper.shunting-yard</module>
     </modules>
 </project>
