@@ -24,6 +24,7 @@ public class Mega24Parser {
 
     // private static final String[] PREFIXES = {"550", "551", "552", "553", "554", "555", "556", "557", "558", "559", "755", "880", "888", "990", "995", "997", "998", "999"};
     private static final String[] PREFIXES = {"555"};
+    private static final String[] PREFIXES = {"555", "999", "995"};
     private static final int LIMIT = 20000;
     private static final String URL = "https://mega24.kg/ru/number/search";
 

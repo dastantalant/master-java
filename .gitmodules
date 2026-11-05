@@ -22,3 +22,6 @@
 [submodule "projects/maths/mP1.j2cl-big-math"]
 	path = projects/maths/mP1.j2cl-big-math
 	url = https://github.com/mP1/j2cl-big-math
+[submodule "projects/metadata-extractor"]
+	path = projects/metadata-extractor
+	url = https://github.com/drewnoakes/metadata-extractor.git

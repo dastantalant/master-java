@@ -19,6 +19,7 @@
         <module>projects</module>
         <module>spring-lab</module>
         <module>sandbox</module>
+        <module>utils</module>
     </modules>
 
     <properties>
